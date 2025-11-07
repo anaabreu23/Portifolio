@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Questrial", sans-serif, "Inika", "Inter"
+}
+
+body {
+    background: linear-gradient(to right, #7C3C7B 5%, #778FCF 100%);
+}
+
+body.dark {
+  background: linear-gradient(to right, #3a0b3b 5%, #1a1f3f 100%);
+  color: #fff;
+}
+
+body.dark #bemvindo {
+  color: #778fcf;
+}
+
+body.dark .navbar svg {
+  fill: #fff;
+}
+
+body.dark .botoes a {
+  color: #fff;
+}
+
+body.dark .botoes a:nth-child(3) {
+  color: #778fcf;
+}
+
+p {
+  color: #fff;
+}
+
+#check {
+  display: none;
+}
+
+.navbar {
+    height: 90px;
+    width: 100%;
+    background-color: rgb(0, 0, 0, 15%);
+    position: fixed;
+}
+
+
+.botoes {
+  margin-top: 20px;
+  margin-left: 550px;
+}
+
+.botoes svg {
+  transform: translateY(10px);
+  cursor: pointer;
+}
+
+.btn_home {
+    color: #3E1042;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 25px;
+    font-family: "inika";
+}
+
+.btn_about {
+    color: #3E1042;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 25px;
+    font-family: "inika";
+}
+
+.btn_projects {
+    color: #778FCF;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 25px;
+    font-family: "inika";
+    font-weight: bolder;
+}
+
+.btn_habilities {
+    width: 9vh;
+    color: #3E1042;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 25px;
+    font-family: "inika";
+
+}
+
+.btn_contact {
+    color: #3E1042;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 25px;
+    font-family: "inika";
+
+}
+
+.main {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    justify-items: center;
+    align-items: center;
+    height: 80vh;
+}
+
+#logoart {
+    width: 431px;
+    height: 127px;
+}
+
+.quadradoazul1 {
+    height: 460px;
+    width: 500px;
+    background-color: #91AEF2;
+    border-radius: 20%;
+    display: inline-block;
+    opacity: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#logohard {
+    width: 350px;
+    height: 350px;
+
+}
+
+.quadradoazul2 {
+    height: 460px;
+    width: 500px;
+    background-color: #91AEF2;
+    border-radius: 20%;
+    display: inline-block;
+    opacity: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.github {
+    display: grid;
+    align-items: center;
+    justify-items: center;
+}
+
+.github h1{text-decoration: none;}
+
+#logogit {
+    width: 100px;
+    height: 100px;
+}
+
+#texto {
+    color: #3E1042;
+    font-family: "Inria Serif";
+}
+
+
+footer {
+display: flex;
+justify-content: center;
+align-items: center;
+height: 20vh;
+}
+
+.link-footer{text-decoration: none;}

@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Questrial", sans-serif, "Inika", "Inter";
+}
+
+body {
+  background: linear-gradient(to right, #7c3c7b 5%, #778fcf 100%);
+  height: 100vh;
+}
+
+body.dark {
+  background: linear-gradient(to right, #3a0b3b 5%, #1a1f3f 100%);
+  color: #fff;
+}
+
+body.dark #bemvindo {
+  color: #778fcf;
+}
+
+body.dark .navbar svg {
+  fill: #fff;
+}
+
+body.dark .botoes a {
+  color: #fff;
+}
+
+body.dark .botoes a:nth-child(1) {
+  color: #778fcf;
+}
+
+#check{display: none;}
+
+.navbar {
+  height: 90px;
+  width: 100%;
+  background-color: rgb(0, 0, 0, 15%);
+  position: fixed;
+}
+
+.botoes {
+  margin-top: 20px;
+  margin-left: 550px;
+}
+
+.botoes svg {
+  transform: translateY(10px);
+  cursor: pointer;
+}
+
+.btn_home {
+  color: #778fcf;
+  text-decoration: none;
+  margin: 15px;
+  font-size: 25px;
+  font-family: "inika";
+  font-weight: bolder;
+}
+
+.btn_about {
+  color: #3e1042;
+  text-decoration: none;
+  margin: 15px;
+  font-size: 25px;
+  font-family: "inika";
+}
+
+.btn_projects {
+  color: #3e1042;
+  text-decoration: none;
+  margin: 15px;
+  font-size: 25px;
+  font-family: "inika";
+}
+
+.btn_habilities {
+  width: 9vh;
+  color: #3e1042;
+  text-decoration: none;
+  margin: 15px;
+  font-size: 25px;
+  font-family: "inika";
+}
+
+.btn_contact {
+  color: #3e1042;
+  text-decoration: none;
+  margin: 15px;
+  font-size: 25px;
+  font-family: "inika";
+}
+
+.tamanhos {
+  display: grid;
+}
+
+#bemvindo {
+  font-family: "Inter";
+  color: #3e1042;
+  font-weight: bolder;
+  font-size: 60px;
+  text-align: left;
+  margin-top: 390px;
+  margin-left: 30px;
+}
+
+.fotoperfil {
+  width: 398px;
+  height: 530px;
+  border-radius: 25%;
+  margin-left: 1200px;
+  margin-top: -320px;
+}

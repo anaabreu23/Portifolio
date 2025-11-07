@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Questrial", sans-serif, "Inika", "Inter"
+}
+
+body {
+    background: linear-gradient(to right, #7C3C7B 5%, #778FCF 100%);
+    height: 100vh;
+}
+
+body.dark {
+  background: linear-gradient(to right, #3a0b3b 5%, #1a1f3f 100%);
+  color: #fff;
+}
+
+body.dark #bemvindo {
+  color: #778fcf;
+}
+
+body.dark .navbar svg {
+  fill: #fff;
+}
+
+body.dark .botoes a {
+  color: #fff;
+}
+
+body.dark .botoes a:nth-child(2) {
+  color: #778fcf;
+}
+
+p{color: #fff;}
+
+#check{display: none;}
+
+.navbar {
+    height: 90px;
+    width: 100%;
+    background-color: rgb(0, 0, 0, 15%);
+    position: fixed;
+}
+
+
+.botoes {
+  margin-top: 20px;
+  margin-left: 550px;
+}
+
+.botoes svg {
+  transform: translateY(10px);
+  cursor: pointer;
+}
+
+.btn_home {
+    color: #3E1042;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 25px;
+    font-family: "inika";
+}
+
+.btn_about {
+    color: #778FCF;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 25px;
+    font-family: "inika";
+    font-weight: bolder;
+}
+
+.btn_projects {
+    color: #3E1042;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 25px;
+    font-family: "inika";
+
+}
+
+.btn_habilities {
+    width: 9vh;
+    color: #3E1042;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 25px;
+    font-family: "inika";
+
+}
+
+.btn_contact {
+    color: #3E1042;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 25px;
+    font-family: "inika";
+
+}
+
+.main{display: grid;
+grid-template-columns: 1fr 1fr;
+justify-items: center;
+align-items: center;
+height: 100vh;}
+
+.blocopreto {
+    height: 350px;
+    width: 750px;
+    background-color: rgb(0, 0, 0, 100%);
+
+    opacity: 60%;
+    border-radius: 5%;
+    display: inline-block;
+}
+
+#textobloco {color: white;
+font-size: 25px;
+margin: 20px;
+text-align: center;
+}
+
+.baloes img{max-width: 80%;}
+
+
+
+#img1{position: relative; 
+color: #3E1042; 
+font-weight: bolder;
+margin-top: 100px;}
+
+#img1 p{position: absolute;
+top: 100px;
+left: 100px;}
+
+
+
+#img2{position: relative;
+color: #3E1042;
+font-weight: bolder;
+}
+
+#img2 p{position: absolute;
+top: 100px;
+left: 90px;
+}
